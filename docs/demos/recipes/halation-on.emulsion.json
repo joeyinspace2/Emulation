@@ -1,0 +1,10 @@
+{
+  "format": "emulsion-recipe",
+  "version": 1,
+  "settings": {
+    "halation": 90,
+    "halThresh": 55,
+    "halRadius": 70,
+    "halHue": 12
+  }
+}

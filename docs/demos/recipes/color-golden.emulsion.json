@@ -1,0 +1,13 @@
+{
+  "format": "emulsion-recipe",
+  "version": 1,
+  "settings": {
+    "film": "gold200",
+    "crop": {
+      "cx": 0.5,
+      "cy": 0.38,
+      "w": 1,
+      "h": 0.74156
+    }
+  }
+}

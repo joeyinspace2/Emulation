@@ -28,13 +28,38 @@ The editor works offline once you have downloaded it. [See the full guide for yo
 
 ## Make it your own
 
-- **Try film looks.** Choose warm colors, soft tones, or black and white.
-- **Add grain and glow.** Grain adds the fine texture you see in film. Halation adds a warm glow around bright parts of a photo.
+The examples below show real EMULSN edits. Watch the divider swipe across each photo to see the change. Each clip pauses at both ends.
+
+### Try a film look
+
+Choose warm colors, soft tones, or black and white. Here, **Golden 200** changes the green trees and blue water in the original photo.
+
+![A swipe compares the original landscape with the Golden 200 film look](docs/demos/golden-color-swipe.gif)
+
+### Find your colors
+
+The same photo can have a different feel. Compare the warmer greens of **Golden 200** with the cooler colors of **Cine 500T**.
+
+![A swipe compares Golden 200 with Cine 500T on the same landscape](docs/demos/film-colors-swipe.gif)
+
+### Add grain and glow
+
+Grain adds the fine texture you see in film. **Halation** adds a warm glow around bright parts of a photo. This clip shows halation: watch the white letters and the orange ring.
+
+![A swipe compares a neon sign with halation off and on](docs/demos/halation-swipe.gif)
+
+### Try a different scan look
+
+Film labs use scanners to turn film into images. The **Film** tab has effects based on the look of **Frontier** and **Noritsu** scanners. Both sides below use Portrait 400; only the scanner changes. Compare the skin tones, reds, and blues.
+
+![A swipe compares the Frontier and Noritsu scanner looks on the same portrait](docs/demos/lab-scanners-swipe.gif)
+
+These looks are creative effects. They are not exact copies of real film or scanner results. GIFs use fewer colors than a full photo export. [See the settings and photo credits](docs/demos/README.md).
+
+### Fine-tune your photo
+
 - **Change the light and color.** Make a photo brighter, bring out shadows, or adjust its colors.
 - **Crop and touch up.** Trim the edges, straighten the image, or remove small spots.
-- **Try a different scan look.** Film labs use scanners to turn film into images. The **Film** tab has effects based on the look of Frontier and Noritsu scanners.
-
-These looks are creative effects. They are not exact copies of real film or scanner results.
 
 ## Your photos and edits
 

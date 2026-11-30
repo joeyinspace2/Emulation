@@ -1,0 +1,14 @@
+{
+  "format": "emulsion-recipe",
+  "version": 1,
+  "settings": {
+    "film": "port400",
+    "scan": "frontier",
+    "crop": {
+      "cx": 0.5,
+      "cy": 0.3,
+      "w": 1,
+      "h": 0.52669
+    }
+  }
+}

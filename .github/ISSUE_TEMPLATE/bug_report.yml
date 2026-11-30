@@ -1,0 +1,53 @@
+name: Report a bug
+description: Tell us what went wrong while using EMULSN.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve EMULSN. Check the [troubleshooting guide](https://github.com/joeyinspace2/Emulation/blob/main/docs/getting-started.md#troubleshooting) first. Issues and attachments are public; use a sample you can share.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include what you expected and what actually happened.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open the editor\n2. Add a photo\n3. ..."
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or download date
+      description: Include the release version, or when and where you downloaded the editor.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and operating system
+      placeholder: Chrome on Windows 11, or Safari on macOS
+    validations:
+      required: true
+  - type: dropdown
+    id: workflow
+    attributes:
+      label: How are you using EMULSN?
+      options:
+        - Downloaded HTML file
+        - Local preview server
+        - Codex or Claude Code plugin
+        - CLI
+        - Another workflow
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Photo details and error message
+      description: File extension, dimensions, camera model for RAW, and exact error text. A small public sample or recipe can help.

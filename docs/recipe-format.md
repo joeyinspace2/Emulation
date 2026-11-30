@@ -1,4 +1,4 @@
-# Emulsion recipe version 1
+# EMULSN recipe version 1
 
 Recipes are plain JSON objects. They contain no executable code and never resolve a source name to a file or URL.
 

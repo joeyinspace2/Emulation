@@ -96,7 +96,7 @@ async function preview(flags, photo) {
     if (existing) await loadRecipe(recipe);
     else await writeFile(recipe, emptyRecipe, {flag:'wx'});
     session = {photo:image, recipe, allowHosts:flags['allow-host'] ? [flags['allow-host']] : [],
-      onBlockedHost: host => process.stderr.write('Emulsion: refused a request for the address "' + host + '". Restart preview with --allow-host ' + host + ' if that is how the editor is opened.\n')};
+      onBlockedHost: host => process.stderr.write('EMULSN: refused a request for the address "' + host + '". Restart preview with --allow-host ' + host + ' if that is how the editor is opened.\n')};
   }
   const server = await serveApp({port:flags.port, session});
   print(session ? {app:'Emulsion',url:server.url,photo:session.photo,recipe:session.recipe,live:true} : {app:'Emulsion',url:server.url});
@@ -137,6 +137,6 @@ async function main() {
   print({output,type:rendered.type,width:rendered.width,height:rendered.height,bytes:rendered.bytes.length});
 }
 main().catch(error => {
-  process.stderr.write('Emulsion: ' + error.message + '\n');
+  process.stderr.write('EMULSN: ' + error.message + '\n');
   process.exitCode = 1;
 });

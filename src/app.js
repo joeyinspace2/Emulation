@@ -571,7 +571,7 @@ function syncChrome() { $$('[data-act=before]').forEach(b => b.classList.toggle(
 
 async function init() {
   glc = $('#gl'); ov = $('#ov'); octx = ov.getContext('2d'); stage = $('#stage');
-  try { engine = new Engine(glc); } catch (e) { $('#fatal').textContent = e.message + ' Emulsion needs a recent version of Chrome, Edge, Safari or Firefox with graphics acceleration turned on.'; $('#fatal').classList.remove('hide'); throw e; }
+  try { engine = new Engine(glc); } catch (e) { $('#fatal').textContent = e.message + ' EMULSN needs a recent version of Chrome, Edge, Safari or Firefox with graphics acceleration turned on.'; $('#fatal').classList.remove('hide'); throw e; }
   glc.addEventListener('webglcontextlost', e => { e.preventDefault(); toast('The graphics card ran out of memory. Reload the page to continue; your edits are saved.', 'err'); });
   buildPanels(); bindUI(); bindStage();
   st.presets = (await idb.get('kv', 'presets')) || []; st.luts = (await idb.get('kv', 'luts')) || {};

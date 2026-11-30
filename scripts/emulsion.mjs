@@ -66,7 +66,7 @@ try{
       // The editor server runs until stopped: stopping the launcher must stop it too.
       const child=spawn(process.execPath,command,{stdio:'inherit',env:process.env});
       for(const signal of ['SIGINT','SIGTERM','SIGHUP'])process.on(signal,()=>child.kill(signal));
-      child.on('error',error=>{process.stderr.write('Emulsion launcher: '+error.message+'\n');process.exitCode=1;});
+      child.on('error',error=>{process.stderr.write('EMULSN launcher: '+error.message+'\n');process.exitCode=1;});
       child.on('exit',status=>{process.exitCode=status ?? 1;});
     }else{
       const result=spawnSync(process.execPath,command,{stdio:'inherit',env:process.env});
@@ -74,4 +74,4 @@ try{
       process.exitCode=result.status ?? 1;
     }
   }
-}catch(error){process.stderr.write('Emulsion launcher: '+error.message+'\n');process.exitCode=1;}
+}catch(error){process.stderr.write('EMULSN launcher: '+error.message+'\n');process.exitCode=1;}

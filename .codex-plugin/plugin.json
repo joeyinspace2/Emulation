@@ -1,16 +1,16 @@
 {
   "name": "emulsion",
   "version": "0.2.0",
-  "description": "Develop photos in the browser with editable recipes, film looks, and local rendering tools.",
+  "description": "EMULSN - Make Your Photos Look Like Film. Edit photos with film looks, lab scanner effects, and reusable recipes.",
   "author": {
     "name": "Joey Pedras"
   },
   "repository": "https://github.com/joeyinspace2/Emulation",
   "skills": "./skills/",
   "interface": {
-    "displayName": "Emulsion",
-    "shortDescription": "Photos, recipes, and a browser darkroom",
-    "longDescription": "Inspect photos, create editable photo recipes, preview film looks and export JPEG, PNG or WebP using the same renderer as the Emulsion browser editor.",
+    "displayName": "EMULSN",
+    "shortDescription": "Make Your Photos Look Like Film",
+    "longDescription": "Edit photos with EMULSN: explore film looks and lab scanner effects, adjust a live preview, save editable recipes, and export JPEG, PNG, or WebP with local rendering.",
     "developerName": "Joey Pedras",
     "category": "Creativity",
     "capabilities": [

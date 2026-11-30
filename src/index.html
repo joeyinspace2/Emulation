@@ -3,7 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Emulsion</title>
+<title>EMULSN - Make Your Photos Look Like Film</title>
+<meta name="description" content="Make Your Photos Look Like Film with EMULSN, a free browser photo editor with film looks, grain, RAW development, and local exports.">
+<meta name="theme-color" content="#171719">
+<link rel="icon" type="image/png" href="data:image/png;base64,/*BRAND_MARK*/">
 <!-- Third-party notices and corresponding-source links travel with this file. -->
 <script type="text/plain" id="emulsion-licenses">/*LICENSES*/</script>
 <style>
@@ -12,7 +15,7 @@
 </head>
 <body data-mod="library" data-empty="1" data-tool="none">
 <header>
-  <div class="brand"><span class="mark"></span>Emulsion</div>
+  <div class="brand" title="EMULSN - Make Your Photos Look Like Film"><span class="mark"></span>EMULSN</div>
   <nav class="mods" aria-label="Module">
     <button type="button" data-mod="library" class="on" title="Library (G)">Library</button>
     <button type="button" data-mod="develop" title="Develop (D)">Develop</button>
@@ -75,16 +78,24 @@
       <div id="welcome">
         <div class="wbox">
           <div class="wmark"></div>
-          <h1>Emulsion</h1>
-          <p class="lead">A darkroom in one file. Raw development, film stocks, halation and grain, running entirely on this computer.</p>
+          <h1>EMULSN</h1>
+          <p class="tagline">Make Your Photos Look Like Film</p>
+          <p class="lead">Find your color. Add grain and glow. Develop and export your photos right here, with no account or upload.</p>
           <div class="wbtns">
-            <button type="button" class="primary big" data-act="open">Open a folder of photos</button>
-            <button type="button" class="big" data-act="add">Add individual photos</button>
+            <button type="button" class="primary big" data-act="add">Add photos</button>
+            <button type="button" class="big" data-act="open">Open a folder</button>
             <button type="button" class="big hide" id="reopen" data-act="reopen"></button>
           </div>
           <p id="welcomeMsg" class="dimtxt"></p>
-          <p class="hint">Or drop photos or a folder anywhere on this window. Raw (CR2, CR3, NEF, ARW, RAF, DNG, ORF, RW2 and more), JPEG, PNG, WebP and AVIF are supported. Your originals are never changed: edits are stored in a catalog file beside them.</p>
-          <p id="fsNote" class="hint warn hide">This browser cannot keep a folder open or write a catalog file, so edits are stored in the browser and exports go to your downloads. Chrome or Edge gives you the full library.</p>
+          <ol class="wsteps">
+            <li><strong>Open a photo.</strong> Add it, then double-click its thumbnail.</li>
+            <li><strong>Choose a look.</strong> Explore presets, then adjust the Film controls.</li>
+            <li><strong>Export a copy.</strong> Save a JPEG, PNG, or WebP. Your original stays unchanged.</li>
+          </ol>
+          <p class="hint">You can also drop photos here. JPEG, PNG, WebP, browser-supported AVIF, and supported RAW files are accepted.</p>
+          <p class="hint">Edits save in this browser, or in a catalog when you allow folder writes. Use Recipes → Use current edits → Save recipe to keep a portable copy.</p>
+          <p id="fsNote" class="hint warn hide">For folder access and catalog files, use desktop Chrome or Edge. Add photos and download exports work without folder access.</p>
+          <p class="hint"><a href="https://github.com/joeyinspace2/Emulation/blob/main/docs/getting-started.md" target="_blank" rel="noopener noreferrer">First-photo guide and troubleshooting ↗</a></p>
         </div>
       </div>
     </div>

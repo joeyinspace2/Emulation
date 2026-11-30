@@ -1,7 +1,7 @@
 {
   "name": "@joeyinspace2/emulsion",
   "version": "0.2.0",
-  "description": "Browser photo development, editable recipes, and tools for AI agents",
+  "description": "EMULSN - Make Your Photos Look Like Film. Browser photo editing, RAW development, and optional AI agent tools.",
   "type": "commonjs",
   "bin": {
     "emulsion": "bin/emulsion.mjs"
@@ -33,7 +33,15 @@
     "THIRD_PARTY_NOTICES.md",
     "third_party/",
     "docs/recipe-format.md",
-    "docs/raw-decoder-build.md"
+    "docs/raw-decoder-build.md",
+    "docs/getting-started.md",
+    "docs/automation.md",
+    "docs/development.md",
+    "docs/film-and-scanners.md",
+    "docs/images/",
+    "CONTRIBUTING.md",
+    "skills/emulsion/",
+    "assets/"
   ],
   "repository": {
     "type": "git",

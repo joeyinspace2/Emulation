@@ -1,11 +1,11 @@
 ---
 name: emulsion
-description: Use when developing or editing photographs, applying film looks, creating reusable photo recipes, or previewing and exporting RAW, JPEG, PNG or WebP photos with Emulsion.
+description: Use when developing or editing photographs, applying film looks, creating reusable photo recipes, or previewing and exporting RAW, JPEG, PNG or WebP photos with EMULSN (formerly Emulsion).
 ---
 
-# Emulsion
+# EMULSN
 
-Emulsion is a browser photo renderer with editable JSON recipes. The editor and CLI use the same WebGL/LibRaw engine. Keep original photos unchanged; deliver an editable recipe alongside the rendered image.
+EMULSN is a browser photo renderer with editable JSON recipes. The editor and CLI use the same WebGL/LibRaw engine. Keep original photos unchanged; deliver an editable recipe alongside the rendered image.
 
 ## Choose the execution route
 

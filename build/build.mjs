@@ -12,6 +12,7 @@ const patch = (from, to) => { if (!worker.includes(from)) throw new Error('LibRa
 patch('(await Kt())', '(await Kt({wasmBinary:Uint8Array.from(atob(self.__b64),c=>c.charCodeAt(0))}))'); // feed the wasm from inline data
 patch('new URL("libraw.wasm",import.meta.url).href', '"libraw.wasm"'); // never fetched; avoids resolving against a blob: URL
 const wasm = fs.readFileSync(path.join(dist, 'libraw.wasm')).toString('base64');
+const brandMark = fs.readFileSync(path.join(root, 'assets', 'emulsn-logo.png')).toString('base64');
 
 const js = ['shaders.js', 'engine.js', 'film.js', 'recipe.js', 'library.js', 'ui.js', 'app.js', 'automation.js'].map(src).join('\n');
 const safe = s => s.replace(/<\/script/gi, '<\\/script');
@@ -26,6 +27,7 @@ const out = src('index.html')
   .replace('/*CSS*/', () => src('style.css'))
   .replace('/*LIBRAW_WORKER*/', () => safe(worker))
   .replace('/*LIBRAW_WASM*/', () => wasm)
-  .replace('/*JS*/', () => safe(js));
+  .replace('/*JS*/', () => safe(js))
+  .replaceAll('/*BRAND_MARK*/', brandMark);
 fs.writeFileSync(path.join(root, 'Emulsion.html'), out);
 console.log('Emulsion.html', (out.length / 1048576).toFixed(2) + ' MB');

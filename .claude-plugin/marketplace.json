@@ -1,6 +1,17 @@
 {
   "name": "emulsion",
-  "owner": {"name": "Joey Pedras"},
-  "metadata": {"description": "Emulsion photo editing tools and recipes for AI agents"},
-  "plugins": [{"name":"emulsion","source":"./","description":"Photo editing with portable recipes and a browser renderer","version":"0.2.0"}]
+  "owner": {
+    "name": "Joey Pedras"
+  },
+  "metadata": {
+    "description": "EMULSN - Make Your Photos Look Like Film"
+  },
+  "plugins": [
+    {
+      "name": "emulsion",
+      "source": "./",
+      "description": "EMULSN photo editing with film looks, editable recipes, and a live browser editor",
+      "version": "0.2.0"
+    }
+  ]
 }

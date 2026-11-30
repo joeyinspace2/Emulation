@@ -246,7 +246,7 @@ function savePreset() {
   st.presets.push({ name, s: d }); idb.set('kv', 'presets', st.presets); renderPresets(); toast('Preset saved');
 }
 function exportPresets() { if (!st.presets.length) return toast('No presets to export yet'); downloadBlob(new Blob([JSON.stringify({ app: 'Emulsion', presets: st.presets }, null, 1)], { type: 'application/json' }), 'Emulsion presets.json'); }
-async function importPresets(file) { try { const j = JSON.parse(await file.text()); if (!Array.isArray(j.presets)) throw 0; for (const p of j.presets) if (p && p.name && p.s) st.presets.push({ name: String(p.name), s: p.s }); idb.set('kv', 'presets', st.presets); renderPresets(); toast('Presets imported'); } catch (e) { toast('That is not an Emulsion presets file.', 'err'); } }
+async function importPresets(file) { try { const j = JSON.parse(await file.text()); if (!Array.isArray(j.presets)) throw 0; for (const p of j.presets) if (p && p.name && p.s) st.presets.push({ name: String(p.name), s: p.s }); idb.set('kv', 'presets', st.presets); renderPresets(); toast('Presets imported'); } catch (e) { toast('That is not an EMULSN presets file.', 'err'); } }
 function renderHistory() {
   const box = $('#history'), p = st.cur; box.replaceChildren(); if (!p || !p.hist) return;
   for (let i = p.hist.length - 1; i >= 0; i--) box.append(el('button', { type: 'button', class: 'item' + (i === p.hi ? ' on' : '') + (i > p.hi ? ' dim' : ''), onclick: () => gotoHist(i) }, p.hist[i].label));

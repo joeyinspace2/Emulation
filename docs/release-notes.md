@@ -1,3 +1,14 @@
+# Unreleased
+
+**EMULSN - Make Your Photos Look Like Film.** The editor and plugin listings now use the new name. Existing filenames, recipes, catalogs, API names, and installation commands remain compatible.
+
+- A new first-photo welcome screen explains import, editing, export, and where edits are saved.
+- The README now leads with a visual preview and a simple quick start, with separate user, scanner, and automation guides.
+- Bug-report and feature-request forms help new users share useful feedback.
+- Support development through Venmo: [@joeypedras](https://venmo.com/joeypedras).
+
+## 0.2.0
+
 Emulsion 0.2.0 adds lab scanners and lets a coding agent edit with you in the same editor.
 
 - **Lab scanner** in the Film tab: None, Frontier SP-3000 or Noritsu HS-1800. Each machine has its own panel with density and colour keys and its own tone, contrast, saturation, sharpening and grain controls. Recipes carry the choice as `scan` with a `frontier` or `noritsu` object.

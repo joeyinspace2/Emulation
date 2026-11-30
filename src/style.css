@@ -42,7 +42,7 @@ input[type=text],input[type=search]{user-select:text;-webkit-user-select:text}
 /* header */
 header{display:flex;align-items:center;gap:14px;padding:0 12px;background:var(--panel);border-bottom:1px solid #0d0d0e;min-width:0}
 .brand{display:flex;align-items:center;gap:8px;font-weight:650;font-size:13px;letter-spacing:.01em}
-.mark,.wmark{width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 50% 50%,#fff3d8 0 18%,#ffb14a 30%,#e4502a 55%,rgba(228,80,42,0) 72%)}
+.mark,.wmark{width:24px;height:24px;flex:none;background:url("data:image/png;base64,/*BRAND_MARK*/") center / contain no-repeat}
 .mods{display:flex;background:#141415;border:1px solid var(--line);border-radius:7px;padding:2px}
 .mods button{border:0;background:transparent;padding:4px 14px;border-radius:5px;color:var(--dim)}
 .mods button.on{background:var(--panel2);color:var(--tx)}
@@ -109,8 +109,13 @@ aside{background:var(--panel);overflow-y:auto;overflow-x:hidden;scrollbar-width:
 #welcome{position:absolute;inset:0;display:none;place-items:center;background:var(--stage);padding:24px;overflow:auto}
 body[data-empty="1"] #welcome{display:grid}
 .wbox{max-width:520px;text-align:center}
-.wmark{width:54px;height:54px;margin:0 auto 18px}
+.wmark{width:92px;height:92px;margin:0 auto 14px}
 .wbox h1{font-size:30px;font-weight:650;letter-spacing:-.01em}
+.tagline{font-size:20px;font-weight:550;line-height:1.35;margin-top:8px;color:var(--tx)}
+.wsteps{text-align:left;margin:8px 0 18px;padding:14px 20px 14px 38px;background:var(--panel);border:1px solid var(--line);border-radius:8px;color:var(--dim);font-size:12px;line-height:1.6}
+.wsteps li+li{margin-top:8px}
+.wsteps strong{color:var(--tx);font-weight:550}
+.wbox a{color:var(--acc);text-underline-offset:3px}
 .lead{color:#b4b4bb;font-size:14px;line-height:1.5;margin:10px 0 22px}
 .wbtns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:16px}
 .wbox .hint{padding:6px 0}

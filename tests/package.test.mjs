@@ -7,6 +7,16 @@ import os from 'node:os';
 import {fileURLToPath} from 'node:url';
 import {unzipSync,strFromU8} from 'fflate';
 const root=fileURLToPath(new URL('../',import.meta.url));
+test('plugin archive is identical across build time zones',()=>{
+  let expected;
+  for(const TZ of ['UTC','America/New_York','Pacific/Auckland']){
+    const result=spawnSync(process.execPath,['scripts/package-plugin.mjs'],{cwd:root,encoding:'utf8',env:{...process.env,TZ}});
+    assert.equal(result.status,0,result.stderr);
+    const archive=readFileSync(path.join(root,'dist/emulsion-plugin.zip'));
+    if(expected)assert.deepEqual(archive,expected,'Archive bytes differ in '+TZ);
+    else expected=archive;
+  }
+});
 test('plugin archive contains a standalone runtime and both platform manifests',()=>{
   const result=spawnSync(process.execPath,['scripts/package-plugin.mjs'],{cwd:root,encoding:'utf8'});
   assert.equal(result.status,0,result.stderr);

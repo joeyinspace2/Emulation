@@ -5,10 +5,13 @@ import {createHash} from 'node:crypto';
 import {zipSync} from 'fflate';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'), payload={};
+// ZIP stores a local wall-clock timestamp without a time zone. Keep those fields
+// constant on every build machine instead of converting a fixed UTC instant.
+const archiveTime=new Date(2026,0,1,0,0,0);
 function add(source,dest=source){
   const full=path.join(root,source);
   if(statSync(full).isDirectory())for(const name of readdirSync(full).sort())add(path.join(source,name),path.join(dest,name));
-  else payload['emulsion/'+dest.split(path.sep).join('/')]=[new Uint8Array(readFileSync(full)),{mtime:new Date('2026-01-01T00:00:00Z')}];
+  else payload['emulsion/'+dest.split(path.sep).join('/')]=[new Uint8Array(readFileSync(full)),{mtime:archiveTime}];
 }
 for(const entry of ['.codex-plugin','.claude-plugin','skills','examples','assets','README.md','LICENSE','THIRD_PARTY_NOTICES.md','third_party','docs/recipe-format.md','docs/raw-decoder-build.md','docs/getting-started.md','docs/automation.md','docs/development.md','docs/film-and-scanners.md','docs/images','CONTRIBUTING.md','scripts/emulsion.mjs'])add(entry);
 for(const entry of ['Emulsion.html','package.json','package-lock.json','bin','lib','src/film.js','src/recipe.js'])add(entry,path.join('runtime',entry));
